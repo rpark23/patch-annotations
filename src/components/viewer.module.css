@@ -1,0 +1,38 @@
+.container {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  margin-top: 2vh;
+}
+
+.counter {
+  
+}
+
+.arrowsContainer {
+  display: flex;
+  margin-top: 1vh;
+}
+
+.arrowsContainer button {
+  border: none;
+  background-color: white;
+  border-radius: 0.5vh;
+  border-width: 1px;
+  padding: 2vw;
+  margin: 0 2vw;
+}
+
+.arrowsContainer button:hover {
+  background-color: #eee;
+  cursor: pointer;
+}
+
+.arrowsContainer button:disabled {
+  background-color: white;
+  cursor: not-allowed;
+}
+
+.annotations {
+  margin-top: 1vh;
+}
